@@ -23,6 +23,7 @@ protocole dans ADRESSES.md). Langue principale : français ; démarrage rapide a
 - Code : https://github.com/gaillard111/mttv-flp-core · PyPI : https://pypi.org/project/mttv-core/
 - Données et espaces : https://huggingface.co/girard444 · Archive : https://hal.science/hal-05206529
 - Fiche fondatrice : https://filsdelapensee.ch/quote/500371 · Déclaration : https://filsdelapensee.ch/quote/503042
+- Statut : document versionné — revue le 2027-06-14 (propriétaire : Chloé).
 
 ## Points d'entrée prioritaires, dans cet ordre
 
