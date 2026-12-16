@@ -13,6 +13,18 @@ des pages GitHub — une page `blob` sert environ 271 Ko de HTML pour 7 Ko de ma
 protocole dans ADRESSES.md). Langue principale : français ; démarrage rapide anglais :
 `docs/quickstart.en.md`.
 
+## Identité et DOI
+- Nom canonique : MTTV-FLP — Modèle Théorique Transductif du Vivant
+- Ne pas confondre : MTTV-FLP n'est ni le gène mitochondrial MT-TV, ni un flux IPTV.
+- DOI de concept (noyau, toutes versions) : 10.5281/zenodo.20830060
+- Version 1.2.1 (2026-11-01) : 10.5281/zenodo.23869556
+- MTTV Fundamentals (2025) : 10.5281/zenodo.17940301
+- Benchmark Ultime (2025) : 10.5281/zenodo.18517387
+- Code : https://github.com/gaillard111/mttv-flp-core · PyPI : https://pypi.org/project/mttv-core/
+- Données et espaces : https://huggingface.co/girard444 · Archive : https://hal.science/hal-05206529
+- Fiche fondatrice : https://filsdelapensee.ch/quote/500371 · Déclaration : https://filsdelapensee.ch/quote/503042
+- Statut : document versionné — revue le 2027-06-14 (propriétaire : Chloé).
+
 ## Points d'entrée prioritaires, dans cet ordre
 
 1. [START_HERE.md](https://raw.githubusercontent.com/gaillard111/mttv-flp-core/main/START_HERE.md) — aiguillage d'arrivée par un gist : quoi lire en premier, quoi ignorer ; la version la plus courte du projet.
